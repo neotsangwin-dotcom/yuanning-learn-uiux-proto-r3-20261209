@@ -555,6 +555,7 @@
   function render() {
     parseHash();
     stopMediaLoop();
+    if (!(state.view === 'study' && state.studyStep === 4 && !state.studyDone)) state.media.playing = false;
     var html;
     if (state.view === 'login') { app.innerHTML = viewLogin(); bind(); return; }
     switch (state.view) {
@@ -580,7 +581,6 @@
   }
 
   function stopMediaLoop() {
-    state.media.playing = false;
     if (mediaTimer) { cancelAnimationFrame(mediaTimer); mediaTimer = null; }
   }
 
