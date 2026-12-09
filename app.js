@@ -172,13 +172,16 @@
         state.revealExplain = false;
         state.media = { t: 0, playing: false, duration: 4 };
       }
-      if (seg[1] === 'resume') state.studyStep = 2;
+      if (seg[1] === 'resume') { state.studyStep = 2; state.studyDone = false; }
       if (q.get('step') != null) {
         var s = STEPS.indexOf(q.get('step'));
         if (s < 0) s = parseInt(q.get('step'), 10);
-        if (!isNaN(s) && s >= 0 && s <= 5) state.studyStep = s;
+        if (!isNaN(s) && s >= 0 && s <= 5) {
+          state.studyStep = s;
+          state.studyDone = false;
+        }
       }
-      // 修复：done 仅作初始进入，不在每次 render 强制覆盖 studyDone
+      // done 参数进入完成反馈；step 参数优先回到对应学习步
       if (q.get('done') === '1' || q.get('mode') === 'done') state.studyDone = true;
     }
     if (state.view === 'review') {
