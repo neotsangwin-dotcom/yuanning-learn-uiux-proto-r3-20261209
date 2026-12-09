@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="900" viewBox="0 0 1200 900">
+  <rect width="1200" height="900" fill="#F7F6F0"/>
+  <text x="56" y="72" font-family="system-ui,sans-serif" font-size="34" fill="#2F6B4F" font-weight="700">演示素材 · 非正式助记图</text>
+  <text x="56" y="118" font-family="system-ui,sans-serif" font-size="24" fill="#5A6B60">demo · 仅用于 UI 原型评审</text>
+  <rect x="120" y="280" width="70" height="220" rx="10" fill="#254B91" opacity="0.9"/>
+  <rect x="210" y="280" width="70" height="220" rx="10" fill="#254B91" opacity="0.9"/>
+  <ellipse cx="520" cy="420" rx="160" ry="90" fill="#7A8A7C"/>
+  <circle cx="390" cy="380" r="70" fill="#7A8A7C"/>
+  <path d="M680 430 Q820 360 900 480" stroke="#7A8A7C" stroke-width="28" fill="none" stroke-linecap="round"/>
+  <path d="M760 560 a55 55 0 1 0 0.1 0" fill="#E6A23C"/>
+  <text x="735" y="575" font-family="Georgia,serif" font-size="54" fill="#F7F6F0">e</text>
+  <text x="56" y="820" font-family="system-ui,sans-serif" font-size="22" fill="#8A958C">合规演示占位 · 不含正式教学版权图</text>
+</svg>
